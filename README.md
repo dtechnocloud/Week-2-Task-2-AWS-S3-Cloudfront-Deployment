@@ -136,6 +136,7 @@ Enabled Static Website Hosting inside bucket properties.
 ### 📸 Screenshot
 
 ```
+
 <img width="1376" height="731" alt="S3-StaticWebHosting" src="https://github.com/user-attachments/assets/dd215df4-03ac-437c-ac65-b5e3b09ca631" />
 
 ```
