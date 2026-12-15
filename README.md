@@ -106,7 +106,6 @@ Created a new S3 bucket for website hosting.
 
 <img width="1376" height="731" alt="S3-Creation" src="https://github.com/user-attachments/assets/0429fc0d-e1f9-4085-83ff-a60174ed5764" />
 
----
 
 ## Step 2: Upload Website Files
 
@@ -118,9 +117,10 @@ Uploaded project files to the bucket.
 - style.css
 - assets folder
 
+### 📸 Screenshot
+
 <img width="1376" height="731" alt="S3-ObjectUploaded" src="https://github.com/user-attachments/assets/f5ff2bab-9d43-47c2-a418-06a2462a10a7" />
 
----
 
 ## Step 3: Enable Static Website Hosting
 
@@ -135,13 +135,9 @@ Enabled Static Website Hosting inside bucket properties.
 
 ### 📸 Screenshot
 
-```
 
 <img width="1376" height="731" alt="S3-StaticWebHosting" src="https://github.com/user-attachments/assets/dd215df4-03ac-437c-ac65-b5e3b09ca631" />
 
-```
-
----
 
 ## Step 4: Configure Bucket Policy
 
@@ -153,12 +149,9 @@ Users can access website content directly through the S3 Website Endpoint.
 
 ### 📸 Screenshot
 
-```
+
 <img width="1376" height="731" alt="S3-Permission" src="https://github.com/user-attachments/assets/ae06f5b3-5cad-4cbb-8e02-9893ae8ba0b6" />
 
-```
-
----
 
 ## Step 5: Verify Website from S3 Endpoint
 
@@ -170,12 +163,9 @@ Accessed website using generated S3 endpoint URL.
 
 ### 📸 Screenshot
 
-```
+
 <img width="1920" height="1020" alt="Screenshot 2026-12-16 002924" src="https://github.com/user-attachments/assets/ed54dd97-5ab4-4ab6-b780-e69bc82850ff" />
 
-```
-
----
 
 ## Step 6: Create CloudFront Distribution
 
@@ -189,12 +179,9 @@ Created a CloudFront Distribution using the S3 website endpoint as origin.
 
 ### 📸 Screenshot
 
-```
+
 <img width="1376" height="731" alt="CDN-step4" src="https://github.com/user-attachments/assets/09827e41-19ed-4fc5-8695-5091122e71fa" />
 
-```
-
----
 
 ## Step 7: Wait for Deployment and Set Permission of CND in S3
 
@@ -210,12 +197,9 @@ A unique CloudFront Domain Name was generated.
 
 ### 📸 Screenshot
 
-```
+
 <img width="1376" height="731" alt="CDN-Permission-IN-S3" src="https://github.com/user-attachments/assets/c318b700-2bcd-4152-a4dd-ab6d1f5ffbde" />
 
-```
-
----
 
 ## Step 8: Access Website Through CloudFront
 
@@ -231,12 +215,9 @@ Opened CloudFront Domain URL.
 
 ### 📸 Screenshot
 
-```
+
 <img width="1920" height="1020" alt="CDN_finalHosting" src="https://github.com/user-attachments/assets/397b6aff-4096-4f55-9c79-5e6ebfcd98e2" />
 
-```
-
----
 
 # ✅ Project Outcomes
 
