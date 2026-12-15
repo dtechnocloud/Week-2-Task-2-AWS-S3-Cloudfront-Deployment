@@ -125,6 +125,8 @@ Uploaded project files to the bucket.
 
 ```
 <img width="1376" height="731" alt="S3-ObjectUploaded" src="https://github.com/user-attachments/assets/5fe35095-7721-41fd-9679-9328a26e3c0f" />
+<img width="1376" height="731" alt="S3-ObjectUploaded" src="https://github.com/user-attachments/assets/f5ff2bab-9d43-47c2-a418-06a2462a10a7" />
+
 
 ```
 
