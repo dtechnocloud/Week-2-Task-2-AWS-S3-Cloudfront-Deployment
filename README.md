@@ -104,10 +104,7 @@ Created a new S3 bucket for website hosting.
 
 ### 📸 Screenshot
 
-```
 <img width="1376" height="731" alt="S3-Creation" src="https://github.com/user-attachments/assets/0429fc0d-e1f9-4085-83ff-a60174ed5764" />
-
-```
 
 ---
 
